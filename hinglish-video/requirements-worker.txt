@@ -1,7 +1,0 @@
-runpod
-numpy
-transformers>=4.46
-accelerate
-snac
-huggingface_hub
-kokoro>=0.9
