@@ -1,0 +1,8 @@
+# Leave everything out except the code
+*
+!requirements.txt
+!app.py
+!Script/*.py
+!Video/*.py
+!Voice/*.py
+!Voice/before_test.txt

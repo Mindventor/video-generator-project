@@ -1,0 +1,23 @@
+# Python 3.12
+# CUDA 12.8 build of torch on Linux and Windows, normal build on Mac
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# App, script and video
+streamlit==1.69.0
+pandas==3.1.2
+requests==2.34.2
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
+
+# Voice
+torch==2.11.0
+transformers==5.27.1
+peft==0.22.0
+snac==1.2.1
+soundfile==0.14.0
+numpy==2.5.5
+
+# Voice training and checks only
+pyarrow==26.0.1
+scipy==1.18.1
+librosa==1.0.1

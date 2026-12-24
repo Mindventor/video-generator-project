@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Datasets and models: too large for git, see README for the downloads
+data/
+models/
+Voice/data/
+Voice/lora/
+
+# Generated files
+jobs/
+Voice/before/
+Voice/after/
+Voice/fear_check/
+*.wav
+*.mp4
+
+# Editor and system
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

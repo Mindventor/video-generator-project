@@ -1,0 +1,74 @@
+﻿python.exe : 
+At line:1 char:587
++ ... tch {} } }; & "C:\Users\user\Desktop\video generator project\.venv\Sc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+trainable params: 48,627,712 || all params: 3,349,494,784 || trainable%: 1.4518
+4807 train clips, 100 eval clips, 1 epoch(s), 1202 steps
+eval loss before training: 5.008
+step 25/1202  loss 4.884  lr 8.3e-05  1 min, ~68 min left
+step 50/1202  loss 4.537  lr 1.7e-04  3 min, ~67 min left
+step 75/1202  loss 4.390  lr 2.0e-04  4 min, ~65 min left
+step 100/1202  loss 4.326  lr 1.9e-04  6 min, ~61 min left
+step 125/1202  loss 4.228  lr 1.9e-04  7 min, ~59 min left
+step 150/1202  loss 4.287  lr 1.8e-04  8 min, ~57 min left
+step 175/1202  loss 4.285  lr 1.8e-04  9 min, ~56 min left
+step 200/1202  loss 4.255  lr 1.8e-04  11 min, ~54 min left
+eval loss 4.240
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+step 225/1202  loss 4.226  lr 1.7e-04  12 min, ~54 min left
+step 250/1202  loss 4.221  lr 1.7e-04  14 min, ~52 min left
+step 275/1202  loss 4.177  lr 1.6e-04  15 min, ~51 min left
+step 300/1202  loss 4.202  lr 1.6e-04  16 min, ~50 min left
+step 325/1202  loss 4.178  lr 1.5e-04  18 min, ~48 min left
+step 350/1202  loss 4.171  lr 1.5e-04  19 min, ~47 min left
+step 375/1202  loss 4.197  lr 1.5e-04  21 min, ~46 min left
+step 400/1202  loss 4.167  lr 1.4e-04  22 min, ~45 min left
+eval loss 4.169
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+step 425/1202  loss 4.181  lr 1.4e-04  24 min, ~44 min left
+step 450/1202  loss 4.140  lr 1.3e-04  25 min, ~42 min left
+step 475/1202  loss 4.119  lr 1.3e-04  27 min, ~41 min left
+step 500/1202  loss 4.129  lr 1.2e-04  28 min, ~39 min left
+step 525/1202  loss 4.122  lr 1.2e-04  29 min, ~38 min left
+step 550/1202  loss 4.132  lr 1.1e-04  31 min, ~36 min left
+step 575/1202  loss 4.105  lr 1.1e-04  32 min, ~35 min left
+step 600/1202  loss 4.126  lr 1.1e-04  33 min, ~33 min left
+eval loss 4.131
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+step 625/1202  loss 4.104  lr 1.0e-04  35 min, ~32 min left
+step 650/1202  loss 4.111  lr 9.7e-05  36 min, ~31 min left
+step 675/1202  loss 4.083  lr 9.2e-05  38 min, ~29 min left
+step 700/1202  loss 4.111  lr 8.8e-05  39 min, ~28 min left
+step 725/1202  loss 4.128  lr 8.4e-05  40 min, ~26 min left
+step 750/1202  loss 4.114  lr 7.9e-05  42 min, ~25 min left
+step 775/1202  loss 4.149  lr 7.5e-05  43 min, ~24 min left
+step 800/1202  loss 4.083  lr 7.1e-05  44 min, ~22 min left
+eval loss 4.109
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+step 825/1202  loss 4.106  lr 6.6e-05  46 min, ~21 min left
+step 850/1202  loss 4.107  lr 6.2e-05  47 min, ~20 min left
+step 875/1202  loss 4.091  lr 5.7e-05  48 min, ~18 min left
+step 900/1202  loss 4.088  lr 5.3e-05  50 min, ~17 min left
+step 925/1202  loss 4.086  lr 4.9e-05  51 min, ~15 min left
+step 950/1202  loss 4.082  lr 4.4e-05  52 min, ~14 min left
+step 975/1202  loss 4.076  lr 4.0e-05  54 min, ~13 min left
+step 1000/1202  loss 4.090  lr 3.6e-05  55 min, ~11 min left
+eval loss 4.090
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+step 1025/1202  loss 4.079  lr 3.1e-05  57 min, ~10 min left
+step 1050/1202  loss 4.117  lr 2.7e-05  58 min, ~8 min left
+step 1075/1202  loss 4.061  lr 2.2e-05  59 min, ~7 min left
+step 1100/1202  loss 4.060  lr 1.8e-05  61 min, ~6 min left
+step 1125/1202  loss 4.050  lr 1.4e-05  62 min, ~4 min left
+step 1150/1202  loss 4.088  lr 9.3e-06  63 min, ~3 min left
+step 1175/1202  loss 4.040  lr 4.9e-06  65 min, ~1 min left
+step 1200/1202  loss 4.059  lr 5.3e-07  66 min, ~0 min left
+eval loss 4.081
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+eval loss 4.081
+saved to C:\Users\user\Desktop\video generator project\Voice\lora
+done in 67 min, best eval loss 4.081
+peak GPU memory 11.0 GB
